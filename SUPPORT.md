@@ -6,4 +6,4 @@
 - Integration comparison: https://docs.culva.dev/integrations
 - Contact: contact@culva.dev
 
-This repository is an official organization-profile surface. It is not the support tracker or source repository for the hosted Culva service or SPM-Polaris.
+This repository is an official organization-profile surface. It is not the support tracker or source repository for the hosted Culva service or Culva Polaris.
