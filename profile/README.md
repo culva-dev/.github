@@ -24,7 +24,7 @@ Most agent memory stops at the first one. Culva is built so the second two follo
 
 ## Maturity — read this before you install
 
-Culva Ledger `1.1.0rc3` is a **release candidate**. Self-hosting is the supported path and is exercised end to end on a clean machine by the acceptance script in `culva-lite`. The hosted service runs a **private alpha**; a public hosted alpha waits on production acceptance.
+Culva Ledger `1.1.0rc3` is a **release candidate**. Self-hosting is the only path that works end to end today; it is a release candidate, and `culva-lite`'s acceptance script exercises it on a clean machine. The hosted service runs a **private alpha**; a public hosted alpha waits on production acceptance.
 
 Interfaces can still change between release candidates. There is no general-availability or uptime commitment yet, and the hosted service and the Ledger core stay proprietary under the published licence terms.
 
@@ -64,7 +64,7 @@ Owner control, corrections with history, a lesson review gate, sessions and dist
 | Repository | Purpose |
 |---|---|
 | [**culva-official**](https://github.com/culva-dev/culva-official) | Official identity, citation, source map, multilingual facts, and machine-readable verification material for Culva, culva.dev, and Culva Ledger. |
-| [**culva-lite**](https://github.com/culva-dev/culva-lite) | Self-hosted deployment assets: compose, migrations, installer, acceptance script. The path to try Culva today. |
+| [**culva-lite**](https://github.com/culva-dev/culva-lite) | The Culva Personal edition, self-hosted: compose, migrations, installer, acceptance script. The path to try Culva today. |
 | [**culva-mcp**](https://github.com/culva-dev/culva-mcp) | MCP package and local shim for the memory tools: lesson, session, skill and team tools included. |
 | [**culva-local-proxy**](https://github.com/culva-dev/culva-local-proxy) | Loopback-only proxy that keeps the upstream provider credential on the user's machine while using hosted Culva memory and deterministic context compression. |
 | [**culva-client**](https://github.com/culva-dev/culva-client) | Python client for hosted memory, the provider gateway, and offline evidence verification. |
