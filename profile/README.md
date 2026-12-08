@@ -51,6 +51,8 @@ Current capability groups: owner-controlled corrections, feedback and a lesson r
 | [**culva-docs-site**](https://github.com/culva-dev/culva-docs-site) | Source of the documentation at docs.culva.dev. |
 | [**culva-mcp**](https://github.com/culva-dev/culva-mcp) | MCP package and local shim for the hosted memory tools, including the new lesson, session, skill and team tools, team deletion included. |
 | [**culva-lite**](https://github.com/culva-dev/culva-lite) | Self-hosted Culva Personal deployment assets: compose, migrations, installer and acceptance script. |
+| [**culva-landing-site**](https://github.com/culva-dev/culva-landing-site) | Source of the culva.dev landing page. |
+| [**edward**](https://github.com/culva-dev/edward) | External control plane for coding agents: deterministic rules, a local semantic scorer and a tamper-evident audit trail. |
 
 Only repositories intentionally made public by Veridical Tech are listed here. The presence of product documentation does not imply that the hosted service or SPM-Polaris is open source.
 
