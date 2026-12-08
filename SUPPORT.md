@@ -1,9 +1,9 @@
 # Support and product information
 
-- Product website: https://spmos.ai/
-- Documentation: https://docs.spmos.ai/
-- Quickstart: https://docs.spmos.ai/quickstart
-- Integration comparison: https://docs.spmos.ai/integrations
-- Contact: contact@spmos.ai
+- Product website: https://culva.dev/
+- Documentation: https://docs.culva.dev/
+- Quickstart: https://docs.culva.dev/quickstart
+- Integration comparison: https://docs.culva.dev/integrations
+- Contact: contact@culva.dev
 
-This repository is an official organization-profile surface. It is not the support tracker or source repository for the hosted SPM service or SPM-Polaris.
+This repository is an official organization-profile surface. It is not the support tracker or source repository for the hosted Culva service or SPM-Polaris.

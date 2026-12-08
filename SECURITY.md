@@ -2,10 +2,10 @@
 
 Do not place credentials, private prompts, customer data, or vulnerability details in a public GitHub issue.
 
-For the published SPM security architecture and trust boundaries, see:
+For the published Culva security architecture and trust boundaries, see:
 
-- https://docs.spmos.ai/security
-- https://docs.spmos.ai/architecture
-- https://docs.spmos.ai/privacy
+- https://docs.culva.dev/security
+- https://docs.culva.dev/architecture
+- https://docs.culva.dev/privacy
 
-Contact: contact@spmos.ai
+Contact: contact@culva.dev
