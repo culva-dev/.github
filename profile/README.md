@@ -1,7 +1,4 @@
 <div align="center">
-  <a href="https://culva.dev/">
-    <img src="https://raw.githubusercontent.com/culva-dev/.github/main/assets/veridicaltech-mark-adaptive-v2.png" alt="Veridical Tech mark" width="88" />
-  </a>
   <h1>Culva</h1>
   <p><strong>Culva — StellarPath Memory Operating System</strong></p>
   <p>Governed long-term-memory infrastructure for AI agents.</p>
@@ -13,24 +10,24 @@
 </div>
 
 > [!IMPORTANT]
-> This organization profile describes the public identity and supported integration surfaces of Culva. It does not publish the source code for the hosted Culva service or Culva Polaris.
+> This organization profile describes the public identity and supported integration surfaces of Culva. It does not publish the source code for the hosted Culva service or Culva Ledger.
 
 ## Official identity
 
 | Entity | Canonical definition |
 |---|---|
 | **Culva** | **StellarPath Memory Operating System** — the governed long-term-memory system developed by Veridical Tech, Inc., and the master brand for its products, prototypes, and official surfaces. |
-| **Culva Polaris** | The current production Culva product: a provider proxy with governed long-term memory for AI agents. |
+| **Culva Ledger** | The current production Culva product: a provider proxy with governed long-term memory for AI agents. |
 | **culva.dev** | The official website and canonical public source of Culva. |
-| **SPM** | Former short form of StellarPath Memory Operating System, not a separate product. The current short name is **Culva**. |
+| **SPM** | Former short form of StellarPath Memory Operating System, not a separate product. The current short name is **Culva**; SPM has been replaced by **Culva Ledger** as the product name. |
 
-These names are related but not interchangeable. Use **Culva** for the master brand and system, **Culva Polaris** for the current production product, and **culva.dev** for the official website.
+These names are related but not interchangeable. Use **Culva** for the master brand and system, **Culva Ledger** for the current production product, and **culva.dev** for the official website.
 
-**Current production release:** Culva Polaris
+**Current production release:** Culva Ledger
 
 ## What we build
 
-Culva Polaris places a governed memory plane around model-provider workflows. Candidate memories are evaluated against tenant, namespace, scope, provenance, and evidence rules before they can be supplied to a model. When no candidate survives admission, the memory path can return `UNKNOWN` and inject no memory.
+Culva Ledger places a governed memory plane around model-provider workflows. Candidate memories are evaluated against tenant, namespace, scope, provenance, and evidence rules before they can be supplied to a model. When no candidate survives admission, the memory path can return `UNKNOWN` and inject no memory.
 
 The public integration paths are:
 
@@ -46,7 +43,7 @@ Current capability groups: owner-controlled corrections, feedback and a lesson r
 
 | Repository | Purpose |
 |---|---|
-| [**culva-official**](https://github.com/culva-dev/culva-official) | Official identity, citation, source map, multilingual facts, and machine-readable verification material for Culva, culva.dev, and Culva Polaris. |
+| [**culva-official**](https://github.com/culva-dev/culva-official) | Official identity, citation, source map, multilingual facts, and machine-readable verification material for Culva, culva.dev, and Culva Ledger. |
 | [**culva-local-proxy**](https://github.com/culva-dev/culva-local-proxy) | Open-source loopback-only proxy that keeps the upstream provider credential on the user's machine while using hosted Culva memory and deterministic context compression. |
 | [**culva-client**](https://github.com/culva-dev/culva-client) | Python client for hosted memory, the provider gateway, and offline evidence verification. |
 | [**culva-docs-site**](https://github.com/culva-dev/culva-docs-site) | Source of the documentation at docs.culva.dev. |
@@ -55,7 +52,7 @@ Current capability groups: owner-controlled corrections, feedback and a lesson r
 | [**culva-landing-site**](https://github.com/culva-dev/culva-landing-site) | Source of the culva.dev landing page. |
 | [**edward**](https://github.com/culva-dev/edward) | External control plane for coding agents: deterministic rules, a local semantic scorer and a tamper-evident audit trail. |
 
-Only repositories intentionally made public by Veridical Tech are listed here. The presence of product documentation does not imply that the hosted service or Culva Polaris is open source.
+Only repositories intentionally made public by Veridical Tech are listed here. The presence of product documentation does not imply that the hosted service or Culva Ledger is open source.
 
 ## Discovery language and claim boundaries
 
