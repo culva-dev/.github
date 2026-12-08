@@ -32,11 +32,10 @@ Interfaces can still change between release candidates. There is no general-avai
 
 | Entity | Canonical definition |
 |---|---|
-| **Culva** | The brand and the system: governed long-term memory for AI agents, developed by Veridical Tech, Inc., and the master brand for its products and official surfaces. |
+| **Culva** | The brand and the system: governed long-term memory for AI agents, the master brand for its products and official surfaces. |
 | **Culva Ledger** | The Culva product: memory, an evidence gate that fails closed, portable evidence bundles, and handoff between sessions and agents. |
-| **Culva OS** | StellarPath Memory Operating System, the system's formal long name. **Culva** is its short form. |
 | **culva.dev** | The official website and canonical public source of Culva. |
-| **SPM** | The retired abbreviation of the formal name, still used in dated publications. Not a separate product. |
+| **retired abbreviations** | The former short forms are gone from current copy and survive only in dated publications. |
 
 These names are related but not interchangeable. Use **Culva** for the brand, **Culva Ledger** for the product, and **culva.dev** for the official website.
 
@@ -44,7 +43,7 @@ The service, docs and console answer on `api.culva.dev`, `docs.culva.dev` and `a
 
 **Current release:** Culva Ledger `1.1.0rc3`, self-hosted release candidate.
 
-> **Disambiguation.** Culva is not an abbreviation, and Culva Ledger is not one either. SPM also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system. In Culva, Culva Ledger, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.
+> **Disambiguation.** Culva is not an abbreviation, and Culva Ledger is not one either. The letters used to stand for something; they no longer do, and nothing in current copy relies on them.
 
 ## What the gate actually does
 
@@ -72,7 +71,7 @@ Owner control, corrections with history, a lesson review gate, sessions and dist
 | [**culva-landing-site**](https://github.com/culva-dev/culva-landing-site) | Source of the culva.dev landing page. |
 | [**edward**](https://github.com/culva-dev/edward) | External control plane for coding agents: deterministic rules, a local semantic scorer and a tamper-evident audit trail. |
 
-Only repositories intentionally made public by Veridical Tech are listed here. The presence of product documentation does not imply that the hosted service or the Culva Ledger core is open source.
+Only repositories intentionally made public are listed here. The presence of product documentation does not imply that the hosted service or the Culva Ledger core is open source.
 
 ## Discovery language and claim boundaries
 
@@ -97,10 +96,10 @@ Public fact mirrors: [简体中文](https://github.com/culva-dev/culva-official/
 
 ## Publisher
 
-Culva is developed by **Veridical Tech, Inc.**, a Delaware C corporation.
+Culva is developed by the Culva project.
 
 - Website: [culva.dev](https://culva.dev/)
 - Documentation: [docs.culva.dev](https://docs.culva.dev/)
 - Contact: [contact@culva.dev](mailto:contact@culva.dev)
 
-© 2026 Veridical Tech, Inc. All rights reserved.
+© 2026 Culva. All rights reserved.

@@ -6,4 +6,4 @@ The public profile content is maintained in [`profile/README.md`](profile/README
 
 This repository contains public descriptive material only. It does not contain the source code for the hosted Culva service or Culva Ledger.
 
-© 2026 Veridical Tech, Inc. All rights reserved.
+© 2026 Culva. All rights reserved.
