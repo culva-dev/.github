@@ -40,7 +40,7 @@ Interfaces can still change between release candidates. There is no general-avai
 
 These names are related but not interchangeable. Use **Culva** for the brand, **Culva Ledger** for the product, and **culva.dev** for the official website.
 
-`culva.dev` is registered-pending: the live service, docs and console still answer on `spmos.ai` (`api.`, `docs.`, `app.`) and move over when its DNS is delegated.
+The service, docs and console answer on `api.culva.dev`, `docs.culva.dev` and `app.culva.dev`.
 
 **Current release:** Culva Ledger `1.1.0rc3`, self-hosted release candidate.
 
@@ -52,7 +52,7 @@ Culva Ledger places a governed memory plane beside model-provider workflows. Can
 
 Integration paths:
 
-- **MCP** — applications keep provider custody and invoke memory through explicit tools at `https://api.spmos.ai/mcp`.
+- **MCP** — applications keep provider custody and invoke memory through explicit tools at `https://api.culva.dev/mcp`.
 - **Hosted Provider Proxy** — provider traffic and memory invocation run through the hosted Culva proxy.
 - **Local Proxy** — provider credentials stay in permissions-restricted local configuration while the proxy uses hosted Culva memory.
 - **Self-hosted** — the whole memory plane runs on your machine, no account and no external API.
