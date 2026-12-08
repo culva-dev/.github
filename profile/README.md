@@ -40,6 +40,8 @@ Interfaces can still change between release candidates. There is no general-avai
 
 These names are related but not interchangeable. Use **Culva** for the brand, **Culva Ledger** for the product, and **culva.dev** for the official website.
 
+`culva.dev` is registered-pending: the live service, docs and console still answer on `spmos.ai` (`api.`, `docs.`, `app.`) and move over when its DNS is delegated.
+
 **Current release:** Culva Ledger `1.1.0rc3`, self-hosted release candidate.
 
 > **Disambiguation.** Culva is not an abbreviation, and Culva Ledger is not one either. SPM also denotes unrelated things — a national security printing organization, a listed momentum ETF ticker, and an academic chip-architecture operating system. In Culva, Culva Ledger, and culva.dev contexts, SPM always meant StellarPath Memory Operating System.
@@ -50,7 +52,7 @@ Culva Ledger places a governed memory plane beside model-provider workflows. Can
 
 Integration paths:
 
-- **MCP** — applications keep provider custody and invoke memory through explicit tools at `https://api.culva.dev/mcp`.
+- **MCP** — applications keep provider custody and invoke memory through explicit tools at `https://api.spmos.ai/mcp`.
 - **Hosted Provider Proxy** — provider traffic and memory invocation run through the hosted Culva proxy.
 - **Local Proxy** — provider credentials stay in permissions-restricted local configuration while the proxy uses hosted Culva memory.
 - **Self-hosted** — the whole memory plane runs on your machine, no account and no external API.
